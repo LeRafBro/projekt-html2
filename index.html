@@ -2,8 +2,98 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Classic Burger</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/reset.css" />
   </head>
-  <body></body>
+  <body>
+    <header>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#" class="active">Products</a>
+        <a href="#">Recipes</a>
+        <a href="#">About</a>
+      </nav>
+      <div>
+        <button class="btn login">Log in</button>
+        <button class="btn signup">Sign up</button>
+      </div>
+    </header>
+
+    <div class="shop">
+      <div class="big">
+        <img src="assets/classic.svg" alt="Classic Burger" />
+
+        <h1>Classic Burger</h1>
+        <p class="kcal">472 kcal</p>
+        <p style="margin-top: 10px">
+          <span class="tag">Fat – <b>26 g</b></span>
+          <span class="tag">Saturates – <b>10 g</b></span>
+          <span class="tag">Sugars – <b>18 g</b></span>
+          <span class="tag">Salt – <b>1 g</b></span>
+        </p>
+        <p class="text">
+          The classic burger is an all-time BBQ favourite. Juicy beef patties
+          with crispy bacon, cheddar, onion, tomato and fresh lettuce, all
+          tucked into a toasted sesame bun.
+        </p>
+        <div class="row">
+          <span class="price">$16</span>
+          <button class="add">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="small-cards">
+        <div class="small">
+          <img src="assets/double.svg" alt="Double Burger" />
+          <h3>Double Burger</h3>
+          <p class="kcal">326 kcal</p>
+          <p class="text">
+            Two beef patties, double cheddar, tomato and crisp lettuce.
+          </p>
+          <div class="row">
+            <span class="price">$18</span><button class="add">Add</button>
+          </div>
+        </div>
+
+        <div class="small">
+          <img src="assets/green.svg" alt="Green Burger" />
+          <h3>Green Burger</h3>
+          <p class="kcal">218 kcal</p>
+          <p class="text">
+            Spinach bun, crispy chicken, fresh herbs and lemon mayo.
+          </p>
+          <div class="row">
+            <span class="price">$20</span><button class="add">Add</button>
+          </div>
+        </div>
+
+        <div class="small">
+          <img src="assets/chili.svg" alt="Taj Chili Burger" />
+          <h3>Taj Chili Burger</h3>
+          <p class="kcal">280 kcal</p>
+          <p class="text">
+            Beetroot bun, spicy beef, pickled onion and mango chili sauce.
+          </p>
+          <div class="row">
+            <span class="price">$22</span><button class="add">Add</button>
+          </div>
+        </div>
+
+        <div class="small">
+          <img src="assets/healthy.svg" alt="Healthy Burger" />
+          <h3>Healthy Burger</h3>
+          <p class="kcal">312 kcal</p>
+          <p class="text">
+            Grilled chicken, avocado sauce, tomato and baby spinach.
+          </p>
+          <div class="row">
+            <span class="price">$14</span><button class="add">Add</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
