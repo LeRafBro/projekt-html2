@@ -103,39 +103,87 @@ h3 {
   margin: 10px 0;
 }
 .tag {
+  display: inline-block;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 5px 10px;
+  margin: 0 5px 8px 0;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
 }
 .text {
+  color: #555;
+  line-height: 1.6;
+  margin: 15px 0 25px;
 }
 .small .text {
+  margin: 0 0 15px;
+  font-size: 14px;
 }
 .kcal {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  color: #777;
 }
 
 .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 .price {
+  font:
+    bold 28px Arial,
+    sans-serif;
 }
 .add {
+  background: #e3f1e6;
+  color: #1f7a3d;
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-weight: bold;
+  font-size: 16px;
 }
 
 .gallery {
+  margin-top: 50px;
 }
 .gallery h2 {
+  margin-bottom: 15px;
 }
 .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
 }
 .gallery-grid div {
+  height: 160px;
+  border: 2px dashed #ccc;
+  border-radius: 20px;
+  background: #fafafa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-family: Arial, sans-serif;
 }
 
-@media() {
+@media (max-width: 800px) {
   body {
+    padding: 15px;
   }
   header {
+    flex-direction: column;
+    gap: 15px;
   }
   .shop {
+    flex-direction: column;
   }
   .small-cards {
+    grid-template-columns: 1fr;
   }
   .gallery-grid {
+    grid-template-columns: 1fr 1fr;
   }
 }
